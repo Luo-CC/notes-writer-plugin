@@ -1,5 +1,5 @@
 {
-  "name": "notes-writer",
+  "name": "notes-writer-plugin",
   "description": "个人知识库笔记书写风格指南。提供编程、电路、PCB、元器件、考研理论、毕业设计、工具教程等11种笔记类型的格式模板与通用写作规则。",
   "author": {
     "name": "LCD_ZGH"

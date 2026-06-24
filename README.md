@@ -15,13 +15,13 @@
 **第一步：添加 marketplace**
 
 ```
-/plugin marketplace add notes-skills https://github.com/<你的用户名>/notes-writer-plugin.git
+/plugin marketplace add notes-skills https://github.com/Luo-CC/notes-writer-plugin.git
 ```
 
 **第二步：安装插件**
 
 ```
-/plugin install notes-writer@notes-skills
+/plugin install notes-writer-plugin@notes-skills
 ```
 
 ## 使用
